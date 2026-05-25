@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GreenByte - Panel de pedidos</title>
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+  <body>
+    <header class="cabecera">
+      <div class="cabecera__texto">
+        <h1>GreenByte</h1>
+        <p class="subtitulo">Panel de pedidos del día</p>
+      </div>
+      <div class="botones-acciones">
+        <button id="btn-pendientes" class="boton boton--secundario">Solo pendientes</button>
+        <button id="btn-todos" class="boton boton--primario">Mostrar todos</button>
+      </div>
+    </header>
+
+    <main class="contenido">
+      <section class="resumen">
+        <div class="resumen__item resumen__item--total">
+          <p>Total de pedidos</p>
+          <span id="total-pedidos">0</span>
+        </div>
+        <div class="resumen__item resumen__item--recaudado">
+          <p>Importe total</p>
+          <span id="total-recaudado">$0</span>
+        </div>
+        <div class="resumen__item resumen__item--iva">
+          <p>IVA incluido</p>
+          <span id="iva-incluido">No</span>
+        </div>
+      </section>
+
+      <section class="control">
+        <div class="control__busqueda">
+          <label for="buscar-cliente">Buscar cliente</label>
+          <input id="buscar-cliente" type="text" placeholder="Escribe un nombre" />
+        </div>
+        <div class="control__opciones">
+          <button id="btn-ordenar" class="boton boton--secundario">Ordenar por precio</button>
+          <button id="btn-iva" class="boton boton--secundario">Mostrar IVA</button>
+        </div>
+      </section>
+
+      <section class="tarjetas" id="contenedor-pedidos"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+[
+  {
+    "cliente": "María López",
+    "menu": "Ensalada Verde + Batido de proteínas",
+    "precio": 120,
+    "extras": "Sin gluten",
+    "estado": "pagado"
+  },
+  {
+    "cliente": "Jorge Martínez",
+    "menu": "Bowl energético + Agua detox",
+    "precio": 95,
+    "extras": "Sin frutos secos",
+    "estado": "pendiente"
+  },
+  {
+    "cliente": "Ana Gómez",
+    "menu": "Wrap de pollo + Jugo natural",
+    "precio": 110,
+    "extras": "Extra aguacate",
+    "estado": "pagado"
+  },
+  {
+    "cliente": "Sofía Díaz",
+    "menu": "Sopa de verduras + Té verde",
+    "precio": 85,
+    "extras": "Vegano",
+    "estado": "pendiente"
+  },
+  {
+    "cliente": "Luis Pérez",
+    "menu": "Salmón con quinoa + Ensalada fresca",
+    "precio": 145,
+    "extras": "Sin lactosa",
+    "estado": "pagado"
+  }
+]
